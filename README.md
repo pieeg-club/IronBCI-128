@@ -72,10 +72,6 @@ No adapter boards or extra wiring are needed: plug in the electrodes, the two ea
 | ![alt tag](images/photo_top_1.jpg "top") | ![alt tag](images/photo_bottom_1.jpg "bottom") |
 | ![alt tag](images/photo_top_2.jpg "top, side view") | ![alt tag](images/photo_bottom_2.jpg "bottom, from above") |
 
-**Reference joined on the board.** In the original design, every channel's – pin had its own trace and had to be joined outside the board. In IronBCI-128 they are joined in copper (red = new copper).
-
-![alt tag](images/reference_on_board.png "reference on board")
-
 ## 4. How to connect electrodes
 
 | What | Where |
