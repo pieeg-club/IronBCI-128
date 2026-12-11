@@ -6,8 +6,6 @@ All updates here https://pieeg.com/
 
 ![alt tag](images/photo_top_2.jpg "IronBCI-128, top side")
 
-> ⚠️ **It is not a medical device!!! And can not be used for any medical purposes!!!**
-> Research and education only. Read [Safety](#10-safety) before the first recording.
 
 ---
 
@@ -324,3 +322,6 @@ Thank you to [Dmitry](https://github.com/dmitry-sukhoruchkin) for making this pr
 - Discord: https://discord.gg/neJ45FR6Sv
 - GitHub: https://github.com/pieeg-club
 - Email: pieeg@pieeg.com
+
+> ⚠️ **It is not a medical device!!! And can not be used for any medical purposes!!!**
+> Research and education only. Read [Safety](#10-safety) before the first recording.
