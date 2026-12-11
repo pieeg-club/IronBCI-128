@@ -296,7 +296,7 @@ IronBCI-128/
 
 ## 11. Acknowledgements and license
 
-Thank you to [Dmitry](https://github.com/dmitry-sukhoruchkin) for making this project live.
+Thank you to [Dmitry](https://github.com/dmitry-sukhoruchkin) for making this project live. Modified from FreEEG-128 
 
 Changes in IronBCI-128:
 - All 128 – inputs joined to the reference on the board.
