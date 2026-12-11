@@ -254,11 +254,7 @@ The pinout of every connector is in [docs/IronBCI128_Electrode_Wiring_and_Channe
 </details>
 
 ## 6. STM32 programming
-
-- The firmware is an STM32CubeIDE project (`firmware/`), inherited from FreeEEG128-alpha.
-- Flash the `.hex` file with an ST-LINK programmer.
-- It reads all 16 ADCs (128 channels) and streams them over USB (J99).
-- Default settings: PGA gain 32 on every channel, external voltage reference (REF2025).
+Update soon
 
 > Tip: with dry or high-offset electrodes, gain 32 can saturate. Use wet Ag/AgCl electrodes, or lower the gain to 8 or 16 in `ads131m0x.c`.
 
@@ -304,7 +300,7 @@ IronBCI-128/
 
 ## 11. Acknowledgements and license
 
-IronBCI-128 is based on **[FreeEEG128-alpha](https://github.com/neuroidss/FreeEEG128-alpha)** by neuroidss (Dmitry). Thank you for the open design.
+Thank you to [Dmitry](https://github.com/dmitry-sukhoruchkin) for making this project live.
 
 Changes in IronBCI-128:
 - All 128 – inputs joined to the reference on the board.
@@ -312,11 +308,7 @@ Changes in IronBCI-128:
 - Ready-to-order factory files.
 
   
-## 13. Acknowledgements
-
-Thank you to [Dmitry](https://github.com/dmitry-sukhoruchkin) for making this project live.
-
-## 14. Contacts
+## 13. Contacts
 
 - https://pieeg.com/
 - Discord: https://discord.gg/neJ45FR6Sv
