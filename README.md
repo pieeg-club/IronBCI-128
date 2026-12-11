@@ -313,13 +313,12 @@ Changes in IronBCI-128:
 - Both ear clips connect on the board (J301).
 - Ready-to-order factory files.
 
-License: **GNU Affero General Public License v3.0** (AGPL-3.0), the same as the original design. See [LICENSE](LICENSE).
+  
+## 13. Acknowledgements
 
-## 12. Citation
+Thank you to [Dmitry](https://github.com/dmitry-sukhoruchkin) for making this project live.
 
-Rakhmatulin, I., Parfenov, A., Traylor, Z. et al. Low-cost brain computer interface for everyday use. *Exp Brain Res* (2021). https://doi.org/10.1007/s00221-021-06231-4
-
-## 13. Contacts
+## 14. Contacts
 
 - https://pieeg.com/
 - Discord: https://discord.gg/neJ45FR6Sv
