@@ -1,0 +1,3 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"J1","1.27mm 2x20 female (to IronBCI-128)","PinSocket_2x20_P1.27mm_Vertical_SMD",0.000000,0.000000,90.000000,bottom
+"J2","2.54mm 2x20 male (electrodes)","PinHeader_2x20_P2.54mm_Vertical",24.130000,-22.000000,-90.000000,top

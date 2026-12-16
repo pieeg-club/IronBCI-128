@@ -1,0 +1,3 @@
+Id,Designator,Package,Quantity,Designation,Manufacturer Part Number,Description,Side,Note
+1,J1,PinSocket_2x20_P1.27mm_Vertical_SMD,1,1.27mm 2x20 female socket,20021321-00040T4LF,"CONN RCPT 40POS 1.27MM DUAL ROW VERTICAL SMD (Amphenol Minitek127)",bottom,"Mates with Amphenol 20021121-00040T4LF headers on the IronBCI-128. Equivalent 1.27mm 2x20 SMD female socket OK."
+2,J2,PinHeader_2x20_P2.54mm_Vertical,1,2.54mm 2x20 male header,TSW-120-07-G-D,"CONN HEADER 40POS 2.54MM DUAL ROW VERTICAL THT",top,"Any 2.54mm 2x20 straight male pin header (standard 6mm mating pins) OK."
